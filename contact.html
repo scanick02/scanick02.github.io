@@ -1,0 +1,82 @@
+<html>
+<head>
+    <title>Contact | Letterpress History</title>
+    <meta name="author" content="Sam Canick">
+    <meta name="description" content="Letterpress History Contact Form">
+    <meta name="keywords" content="Printing, Letterpress, Art, Design">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Staatliches&display=swap');
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <nav>
+                <ul>
+                    <li class="navOption">
+                        <img id="menuIcon" src="images/hamburgerIcon.svg" alt="Menu Button"/>
+                        <div id="navPages">
+                            <div class="navPageHolder"><a href="index.html" class="navPage">Home</a><br></div>
+                            <div class="navPageHolder"><a href="gallery.html" class="navPage">Gallery</a><br></div>
+                            <div class="navPageHolder"><a href="table.html" class="navPage">Parts</a><br></div>
+                            <div class="navPageHolder"><a href="maps.html" class="navPage">Print Shops</a><br></div>
+                            <div class="navPageHolder"><a href="contact.html" class="navPage">Contact Us</a><br></div>
+                        </div>
+                    </li>
+                    <li class="navOption">
+                        <img href="index.html" id="homeIcon" src="images/homeIcon.svg" alt="Home Button"/>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="titleSection">
+            <div class="titleDiv">
+                <h1 id="titleText">Letterpress Contact & Feedback Form</h1>
+                <img id="titleUnderline" src="images/titleUnderline.png" alt="Decorative Underline"/>
+            </div>
+        </section>
+
+        <section id="pageContent">
+            <div class="paragraph">
+                <a>Thanks for spending time on our website. If you want to give us your feedback on what you would like to see more of here, or you want to hear future news about modern letterpress printing, fill out the form below! Any response is greatly appreciated.</a>
+            </div>
+            <div class="form">
+                <form action="http://www.example.com/subscribe.php" method="get">
+                <!-- the example link above is taken from HTML and CSS: Design and Build Websites by Jon Duckett. this website is not built to collect submitted responses, so this form is included purely for demonstration of skills. -->
+                    <label>Your name:<br><br>
+                        <input class="textInput" type="text" name="yourName" maxlength="30" required="required"/>
+                    </label><br><br>
+                    <label>What would you like to see more of?<br><br>
+                        <textarea class="textInput" name="feedback" cols="60" rows="10"></textarea>
+                    </label><br><br>
+                    <label>How much experience do you have with letterpress printing?<br><br>
+                        <select class="dropdown" name="Experience">
+                            <option value="0">None</option>
+                            <option value="1">A little</option>
+                            <option value="2">A decent amount</option>
+                            <option value="3">A lot</option>
+                            <option value="4">I'm a master</option>
+                        </select>
+                    </label><br><br>
+                    <label>Do you want to receive exclusive updates in the future?<br><br>
+                        <input class="subscribe" type="radio" name="subscribeChoice" value="Yes"/> Yes
+                        <input class="subscribe" type="radio" name="subscribeChoice" value="No"/> No
+                    </label><br><br>
+                    <input class="submit" type="submit" name="submit" value="Submit Form"/>
+                </form>
+            </div>
+        </section>
+    </main>
+        
+    <footer>
+        <div id="footerDiv">
+            <a>Created by Sam Canick<br>sam.canick@gmail.com</a>
+        </div>
+    </footer>
+</body>
+
+</html>
